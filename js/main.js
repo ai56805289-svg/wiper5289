@@ -286,7 +286,7 @@ function buildMessage(r) {
   return `안녕하세요. CLEARMAX PRO 와이퍼 주문 문의드립니다.\n\n` + box +
     `차종: ${title(r)}\n연식: ${r.years || '-'}\n커넥터: ${r.adapter}\n` +
     `길이: 운전석 ${r.driver} / 조수석 ${r.passenger}${same}\n` +
-    `수량: 1세트\n가격: ${won(g.price)} + 배송비 ${won(SHIPPING.fee)} = ${won(g.price + SHIPPING.fee)}\n(2세트 이상도 배송비는 1건만)\n\n` +
+    `수량: 1세트\n가격: ${won(g.price)} + 택배비 ${won(SHIPPING.fee)} = ${won(g.price + SHIPPING.fee)}\n(여러 세트도 택배비는 1번만)\n\n` +
     `※ 단순 변심 반품은 왕복 택배비 고객 부담, 장착·사용한 제품은 반품 불가에 동의합니다.\n\n` +
     `받는 분 / 주소: \n\n주문 확인 부탁드립니다.`;
 }
