@@ -2,7 +2,7 @@
 
 수입차 차종·연식별 와이퍼 호환표와 문자 주문 페이지입니다. 정적 사이트(HTML/CSS/JS)라 서버 없이 배포됩니다.
 
-주소: https://ai56805289-svg.github.io/wiper5289/ (GitHub Pages, main 브랜치)
+주소: https://ai56805289-svg.github.io/wipe5289/ (GitHub Pages, main 브랜치)
 
 ## 현재 판매 조건 (2026-12)
 - 가격: **전 차종 1세트(운전석+조수석) 10,000원 + 택배비 5,000원**, 여러 세트도 택배비는 1번만
